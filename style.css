@@ -1,0 +1,28 @@
+.boxx{
+    background-color: rgb(215, 228, 30);
+   border: 1px solid black;
+   border-radius: 5%;
+    height: 65vh;
+    width:40vh;
+    justify-content: center;
+    margin: auto;
+    text-align: center;
+    
+}
+     
+.box{
+    height: 18.5vh;
+    text-align: center;
+    border: 1px solid black;
+    background-color: white;
+    
+}
+.three{
+    border-radius: 0 0 5% 5%;
+     border: 1px 1px 2px 2px solid black;
+}
+.box:hover{
+    background-color: blueviolet;
+}
+
+

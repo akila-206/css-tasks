@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+}
+body{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    height: 100vh;
+}
+button{
+    padding: 50px;
+    color: blue;
+    background-color: aqua;
+}
+button:hover{
+   animation: bgcol 3s ease-in-out 1;
+}
+@keyframes bgcol{
+    0%{
+        background-color: palevioletred;
+    }
+    50%{
+        background-color: darkgreen;
+    }
+}
+ 
